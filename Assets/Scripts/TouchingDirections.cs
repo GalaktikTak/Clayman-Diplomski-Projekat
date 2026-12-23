@@ -34,8 +34,6 @@ public class TouchingDirections : MonoBehaviour
 
     private void FixedUpdate()
     {
-        // Because the player rotates on the Y-axis, transform.right 
-        // natively points in the exact direction the character faces.
         castDirection = transform.right;
 
         OnGround = touchingCollider.Cast(Vector2.down, contactFilter, hits, distanceToObstacle) > 0;
