@@ -7,7 +7,6 @@ public class Shockwave : MonoBehaviour
 {
     [Header("Shockwave Settings")]
     [SerializeField] private float speed = 8f;
-    //[SerializeField] private float lifetime = 1f;
     [SerializeField] private int damage = 1;
 
     private Vector2 moveDirection = Vector2.left;
@@ -16,7 +15,6 @@ public class Shockwave : MonoBehaviour
     {
         moveDirection = direction.normalized;
 
-        // Flip visual transform if moving right
         if (moveDirection.x < 0)
         {
             Vector3 scale = transform.localScale;
@@ -24,7 +22,6 @@ public class Shockwave : MonoBehaviour
             transform.localScale = scale;
         }
 
-        //Destroy(gameObject, lifetime);
     }
 
     public void DestoryShockwave()
@@ -39,7 +36,6 @@ public class Shockwave : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Check for Damagable component on the player
         Damagable damagable = collision.GetComponent<Damagable>();
         if (damagable != null && collision.CompareTag("Player"))
         {
