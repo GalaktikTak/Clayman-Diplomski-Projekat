@@ -25,7 +25,7 @@ public class WaspEnemy : Enemy
 
     private Transform playerTransform;
 
-    // Wasp States
+    
     private enum WaspState { Patrol, WindingUp, Swooping, Returning }
     private WaspState currentState = WaspState.Patrol;
 
