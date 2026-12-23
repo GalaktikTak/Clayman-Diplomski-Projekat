@@ -18,7 +18,6 @@ public class TutorialUI : MonoBehaviour
     {
         canvasGroup = GetComponent<CanvasGroup>();
 
-        // Ensure panel starts fully invisible
         canvasGroup.alpha = 0f;
         canvasGroup.blocksRaycasts = false;
         gameObject.SetActive(false);
@@ -39,12 +38,8 @@ public class TutorialUI : MonoBehaviour
 
     public void Hide()
     {
-        /*if (currentFadeRoutine != null) StopCoroutine(currentFadeRoutine);
-        currentFadeRoutine = StartCoroutine(FadeAndDisable());*/
             if (currentFadeRoutine != null) StopCoroutine(currentFadeRoutine);
 
-            // SAFETY FIX: Only start the coroutine if the GameObject is active in the scene.
-            // If it was already deactivated or interrupted, we reset it instantly instead of throwing an error.
             if (gameObject.activeInHierarchy)
             {
                 currentFadeRoutine = StartCoroutine(FadeAndDisable());
