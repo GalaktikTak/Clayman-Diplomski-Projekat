@@ -17,7 +17,7 @@ public class DisplayCard : MonoBehaviour
         CardEvents.OnPickUpEvent -= Display;
     }
 
-    public void Display() //_ means I take a value, but I don't care for it
+    public void Display() 
     {
         StartCoroutine(DisplayRoutine());
     }
