@@ -15,7 +15,6 @@ public class FireProjectile : MonoBehaviour
 
     public void Fire()
     {
-        // Spawn the projectile inheriting the Player's exact current rotation
         Instantiate(projectilePrefab, launchPosition.position, transform.rotation);
     }
 }
