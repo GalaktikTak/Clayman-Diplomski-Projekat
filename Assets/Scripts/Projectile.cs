@@ -16,8 +16,6 @@ public class Projectile : MonoBehaviour
 
     void FixedUpdate()
     {
-        // transform.right automatically points Left (-1) or Right (1) 
-        // based on the rotation inherited from the player
         rb.velocity = new Vector2(transform.right.x * projectileSpeed, rb.velocity.y);
     }
 
