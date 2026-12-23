@@ -16,7 +16,6 @@ public class LevelStartMovementTutorial : MonoBehaviour
 
     private void Start()
     {
-        // Automatically trigger the movement tutorial when the scene loads
         BeginTutorial();
     }
 
@@ -36,7 +35,6 @@ public class LevelStartMovementTutorial : MonoBehaviour
 
         if (playerController != null)
         {
-            // Check the public getter on PlayerController
             if (playerController.PlayerInput < 0) movedLeft = true;
             if (playerController.PlayerInput > 0) movedRight = true;
 
@@ -56,7 +54,6 @@ public class LevelStartMovementTutorial : MonoBehaviour
             tutorialUI.Hide();
         }
 
-        // Disable this component so it stops running once finished
         enabled = false;
     }
 }
