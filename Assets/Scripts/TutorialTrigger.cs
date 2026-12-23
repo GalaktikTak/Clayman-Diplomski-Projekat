@@ -39,7 +39,6 @@ public class TutorialTrigger : MonoBehaviour
     {
         if (!isActive) return;
 
-        // Clean per-frame polling for actions that check continuous button states
         switch (tutorialType)
         {
             case TutorialType.Duck:
@@ -52,7 +51,6 @@ public class TutorialTrigger : MonoBehaviour
     {
         if (playerController == null) return;
 
-        // ONLY handle event subscriptions and unsubscriptions here!
         switch (tutorialType)
         {
             case TutorialType.Jump:
@@ -106,7 +104,7 @@ public class TutorialTrigger : MonoBehaviour
             tutorialUI.Hide();
         }
 
-        gameObject.SetActive(false); // Disables this trigger permanently after completion
+        gameObject.SetActive(false); 
     }
 
     private void OnDisable()
