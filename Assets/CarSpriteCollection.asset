@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34f0496af940d9c4eb46e267129240af, type: 3}
+  m_Name: CarSpriteCollection
+  m_EditorClassIdentifier: 
+  carSprites:
+  - {fileID: -25717082, guid: 334d1cde13013af499297abaaa9f78e6, type: 3}
+  - {fileID: 21300000, guid: 68793406ccfa55c41a0fb923d8750ed6, type: 3}
+  - {fileID: 21300000, guid: 649da67e2c3882542a676ef58353168e, type: 3}
